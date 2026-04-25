@@ -1226,7 +1226,7 @@ function QuotePage({ go }: { go: (r: string) => void }) {
                   ["Best time", data.preferredTime],
                   ["Contact via", data.preferredContact],
                   data.notes ? ["Notes", data.notes] : null,
-                ].filter(Boolean).map(([k, v], i) => (
+               ].filter((x): x is [string, string] => Array.isArray(x)).map(([k, v], i) => (
                   <div key={i} className="review-row">
                     <div className="review-key">{k}</div>
                     <div className="review-val">{v}</div>
