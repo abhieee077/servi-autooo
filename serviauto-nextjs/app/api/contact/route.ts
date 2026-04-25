@@ -56,7 +56,7 @@ export async function POST(req: Request) {
       await resend.emails.send({
         from: "Servi Auto Contact <leads@serviauto.ca>",
         to: process.env.ADMIN_EMAIL || "admin@serviauto.ca",
-        replyTo: email,
+        reply_to: email,
         subject: `💬 Website message from ${name}`,
         html: `
 <div style="font-family:-apple-system,Helvetica,sans-serif;max-width:600px;margin:0 auto;">
