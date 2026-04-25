@@ -104,7 +104,7 @@ export async function sendCustomerConfirmation(q: Quote): Promise<void> {
   await resend.emails.send({
     from: FROM_HELLO,
     to: q.email,
-    replyTo: "info@serviauto.ca",
+    reply_to: "info@serviauto.ca",
     subject: `We got your quote request — Servi Auto`,
     html: `
 <!DOCTYPE html>
